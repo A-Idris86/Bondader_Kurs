@@ -13,3 +13,5 @@ console.log("This cusomer is eligible for DL: " + eligibilityForDriversLicense)
 // Logical "NOT"
 // console.log(!true)
 console.log(6!==10)
+console.log('test')
+console.log('testtetstetbdg')

@@ -11,7 +11,7 @@
 // also z. B. eines Arrays, eines Strings, einer Map oder eines Sets. 
 // Du musst dich dabei nicht um Indizes oder Längen kümmern.
 // for loop (for i loop)
-for (i=0; i<5; i++){
+for (let i=0; i<5; i++){
     console.log('Hello Word!' +i)
 }
 var cars = ["Volvo", "toyota", "Tesla"]

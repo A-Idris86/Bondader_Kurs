@@ -61,6 +61,8 @@ test('Checkboxes', async({page}) =>{
     await box.check({force:true})
     await expect(box).toBeChecked()
  }
+
+ //alternativ
 for (let i = 0; i < await allBoxes.count(); i++) {
             const box = allBoxes.nth(i)
             await box.check({force : true})
